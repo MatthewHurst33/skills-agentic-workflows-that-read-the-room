@@ -26,6 +26,7 @@ network:
 engine:
   id: copilot
   copilot-sdk: true
+model: gpt-5.4
 ---
 
 # Update Mona's GitHub Info website
