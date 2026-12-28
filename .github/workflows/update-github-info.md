@@ -22,9 +22,11 @@ network:
   allowed:
     - github.com
     - github.blog
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
+model: gpt-5.4
 ---
 
 # Update Mona's GitHub Info website
@@ -34,9 +36,11 @@ Read `notes/mona-notes.md` before making changes.
 Use web-fetch to read these sources:
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
 
 Update `site/content/github-info.md` with concise, practical guidance for developers.
-Include source context whenever a change comes from the GitHub Blog or GitHub Changelog.
+Include source context whenever a change comes from the GitHub Blog, GitHub Changelog,
+or Awesome Copilot workflows.
 
 Open a pull request for Mona to review. Use a pull request title that mentions Mona or GitHub Info.
 Do not write directly to `main`; rely on `safe-outputs` with `create-pull-request`.
