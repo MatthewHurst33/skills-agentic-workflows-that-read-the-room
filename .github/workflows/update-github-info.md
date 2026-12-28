@@ -26,7 +26,7 @@ network:
 engine:
   id: copilot
   copilot-sdk: true
-model: gpt-5.4
+model: gpt-6-luna
 ---
 
 # Update Mona's GitHub Info website
